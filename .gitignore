@@ -1,0 +1,8 @@
+node_modules/
+www/
+.DS_Store
+ios/App/App/public/
+ios/DerivedData/
+xcuserdata/
+*.p8
+.env

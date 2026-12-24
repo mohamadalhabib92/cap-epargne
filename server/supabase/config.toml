@@ -1,0 +1,2 @@
+[functions.analyse]
+verify_jwt = false
